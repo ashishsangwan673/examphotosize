@@ -1,0 +1,23 @@
+# ExamPhotoSize
+
+> Free online tool to resize photo and signature to the exact size (KB and dimensions) required for Indian government exam forms. No signup, no watermark. Processing happens in the browser.
+
+## Pages
+- [Home](https://examphotosize.vercel.app/): Photo & signature resize for SSC, IBPS, Railway, NEET, JEE, UPSC, UP Police
+- [SSC](https://examphotosize.vercel.app/ssc.html)
+- [SSC GD](https://examphotosize.vercel.app/sscgd.html)
+- [IBPS / Bank](https://examphotosize.vercel.app/ibps.html)
+- [Railway](https://examphotosize.vercel.app/railway.html)
+- [NEET](https://examphotosize.vercel.app/neet.html)
+- [JEE](https://examphotosize.vercel.app/jee.html)
+- [UPSC](https://examphotosize.vercel.app/upsc.html)
+- [UP Police](https://examphotosize.vercel.app/uppolice.html)
+- [Bihar Police](https://examphotosize.vercel.app/biharpolice.html)
+- [DSSSB](https://examphotosize.vercel.app/dsssb.html)
+- [CTET](https://examphotosize.vercel.app/ctet.html)
+- [NDA](https://examphotosize.vercel.app/nda.html)
+- [Agniveer](https://examphotosize.vercel.app/agniveer.html)
+- [PAN Card](https://examphotosize.vercel.app/pan.html)
+- [Passport](https://examphotosize.vercel.app/passport.html)
+
+Always check your exam notification for the exact photo/signature size — requirements change between notifications.
