@@ -1,23 +1,50 @@
 # ExamPhotoSize
 
-> Free online tool to resize photo and signature to the exact size (KB and dimensions) required for Indian government exam forms. No signup, no watermark. Processing happens in the browser.
+Free online tool to resize photo and signature to the exact size (KB and dimensions) required for Indian government exam forms — SSC CGL/CHSL/GD/MTS, IBPS PO/Clerk, SBI PO/Clerk, RRB NTPC/Group D, NEET, JEE, CUET, UPSC, NDA, CDS, AFCAT, GATE, CAT, CTET, UPTET, KVS/NVS, DSSSB, police exams (UP, Bihar, Rajasthan, MP, Haryana, Delhi), Agniveer, Patwari, PAN, Passport. No signup, no watermark. Processing happens in the browser.
 
 ## Pages
-- [Home](https://examphotosize.vercel.app/): Photo & signature resize for SSC, IBPS, Railway, NEET, JEE, UPSC, UP Police
-- [SSC](https://examphotosize.vercel.app/ssc.html)
-- [SSC GD](https://examphotosize.vercel.app/sscgd.html)
-- [IBPS / Bank](https://examphotosize.vercel.app/ibps.html)
-- [Railway](https://examphotosize.vercel.app/railway.html)
-- [NEET](https://examphotosize.vercel.app/neet.html)
-- [JEE](https://examphotosize.vercel.app/jee.html)
-- [UPSC](https://examphotosize.vercel.app/upsc.html)
-- [UP Police](https://examphotosize.vercel.app/uppolice.html)
-- [Bihar Police](https://examphotosize.vercel.app/biharpolice.html)
-- [DSSSB](https://examphotosize.vercel.app/dsssb.html)
-- [CTET](https://examphotosize.vercel.app/ctet.html)
-- [NDA](https://examphotosize.vercel.app/nda.html)
-- [Agniveer](https://examphotosize.vercel.app/agniveer.html)
-- [PAN Card](https://examphotosize.vercel.app/pan.html)
-- [Passport](https://examphotosize.vercel.app/passport.html)
+- https://examphotosize.vercel.app/
+- https://examphotosize.vercel.app/ssc
+- https://examphotosize.vercel.app/ibps
+- https://examphotosize.vercel.app/upsc
+- https://examphotosize.vercel.app/neet
+- https://examphotosize.vercel.app/jee
+- https://examphotosize.vercel.app/railway
+- https://examphotosize.vercel.app/uppolice
+- https://examphotosize.vercel.app/pan
+- https://examphotosize.vercel.app/passport
+- https://examphotosize.vercel.app/sscgd
+- https://examphotosize.vercel.app/dsssb
+- https://examphotosize.vercel.app/biharpolice
+- https://examphotosize.vercel.app/ctet
+- https://examphotosize.vercel.app/nda
+- https://examphotosize.vercel.app/agniveer
+- https://examphotosize.vercel.app/ssccgl
+- https://examphotosize.vercel.app/sscchsl
+- https://examphotosize.vercel.app/sscmts
+- https://examphotosize.vercel.app/ibpspo
+- https://examphotosize.vercel.app/ibpsclerk
+- https://examphotosize.vercel.app/sbipo
+- https://examphotosize.vercel.app/sbiclerk
+- https://examphotosize.vercel.app/rrbntpc
+- https://examphotosize.vercel.app/rrbgroupd
+- https://examphotosize.vercel.app/rajasthanpolice
+- https://examphotosize.vercel.app/mppolice
+- https://examphotosize.vercel.app/haryanapolice
+- https://examphotosize.vercel.app/delhipolice
+- https://examphotosize.vercel.app/cds
+- https://examphotosize.vercel.app/afcat
+- https://examphotosize.vercel.app/gate
+- https://examphotosize.vercel.app/cat
+- https://examphotosize.vercel.app/cuet
+- https://examphotosize.vercel.app/patwari
+- https://examphotosize.vercel.app/uptet
+- https://examphotosize.vercel.app/kvs
+- https://examphotosize.vercel.app/custom20
+- https://examphotosize.vercel.app/custom50
+- https://examphotosize.vercel.app/custom100
+- https://examphotosize.vercel.app/about
+- https://examphotosize.vercel.app/privacy
+- https://examphotosize.vercel.app/contact
 
 Always check your exam notification for the exact photo/signature size — requirements change between notifications.
